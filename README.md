@@ -169,7 +169,7 @@ google colab notebooks/04_model_optimization.ipynb
 ```
 
 6. View Power BI dashboard
-- Open `dashboards/revenue_forecast.pbix` in Power BI Desktop
+- Open `dashboards/Revenue_prediction.pbix` in Power BI Desktop
 
 ### Making Predictions
 ```python
